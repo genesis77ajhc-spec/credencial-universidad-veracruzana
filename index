@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal · Credencial</title>
+  <style>
+    :root {
+      --barra-principal: #0d47a1;
+      --barra-acento: #2e7d32;
+      --fondo-pagina: #e9eef3;
+      --fondo-rejilla: rgba(13, 71, 161, 0.035);
+      --panel: #ffffff;
+      --borde: #cfd8e3;
+      --texto: #1f2937;
+      --texto-suave: #5c6b7a;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color: var(--texto);
+      background-color: var(--fondo-pagina);
+      background-image:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.55) 0%, rgba(233, 238, 243, 0.92) 220px),
+        repeating-linear-gradient(
+          0deg,
+          transparent,
+          transparent 23px,
+          var(--fondo-rejilla) 23px,
+          var(--fondo-rejilla) 24px
+        );
+    }
+
+    .topbar {
+      height: 54px;
+      background: var(--barra-principal);
+      border-bottom: 3px solid var(--barra-acento);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.12);
+    }
+
+    .topbar-titulo {
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    .topbar-estado {
+      font-size: 0.82rem;
+      opacity: 0.9;
+    }
+
+    .lienzo {
+      max-width: 1080px;
+      margin: 28px auto 40px;
+      padding: 0 16px;
+    }
+
+    .marco-portal {
+      background: var(--panel);
+      border: 1px solid var(--borde);
+      border-radius: 8px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+      overflow: hidden;
+    }
+
+    .marco-cabecera {
+      padding: 12px 18px;
+      background: #f6f9fc;
+      border-bottom: 1px solid var(--borde);
+      font-size: 0.88rem;
+      color: var(--texto-suave);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .zona-credencial {
+      padding: 28px 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #fcfdfe;
+    }
+
+    .zona-credencial img {
+      display: block;
+      max-width: 100%;
+      width: auto;
+      height: auto;
+      border-radius: 6px;
+    }
+
+    .pie-portal {
+      padding: 12px 18px;
+      border-top: 1px solid var(--borde);
+      background: #f6f9fc;
+      font-size: 0.78rem;
+      color: var(--texto-suave);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-titulo">Sistema Institucional</div>
+    <div class="topbar-estado">Vista previa</div>
+  </header>
+
+  <main class="lienzo">
+    <section class="marco-portal" aria-label="Contenedor de credencial">
+      <div class="marco-cabecera">
+        <span>Credencial</span>
+        <span>Consulta</span>
+      </div>
+
+      <div class="zona-credencial">
+        <img src="./credencial.png" alt="Credencial" />
+      </div>
+
+      <div class="pie-portal">
+        Sitio estático · GitHub Pages
+      </div>
+    </section>
+  </main>
+</body>
+</html>
